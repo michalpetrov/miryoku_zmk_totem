@@ -28,7 +28,6 @@ on:
         - "QWERTY"
         - "QWERTZ"
         - "Workman"
-        - "Gallium"
       nav:
         description: 'nav'
         required: false
